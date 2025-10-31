@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App background gradient */
+.sp-gradient {
+  @apply bg-gradient-to-br from-blue-900 via-blue-800 to-teal-700;
+}
+
+.dark body {
+  /* Ensure body uses dark background */
+}
+
+body {
+  @apply bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100;
+}
+
+.card {
+  @apply bg-white dark:bg-gray-800 rounded-2xl shadow-card border border-gray-100 dark:border-gray-700;
+}
+
+.nav-link {
+  @apply flex items-center gap-3 px-4 py-2 rounded-xl text-gray-200 hover:bg-white/10 transition;
+}
+
+.nav-link-active {
+  @apply bg-white/15 text-white shadow-sm;
+}
+
+.page-title {
+  @apply text-xl font-semibold text-gray-900 dark:text-gray-100;
+}
+
+
